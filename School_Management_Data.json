@@ -1,0 +1,22 @@
+{
+    "Students": [
+        {
+            "name": "SOknowladge113",
+            "Rollno": "STU-2024",
+            "age": 18,
+            "email": "soknow@gmail.com",
+            "grade": {
+                "Calculus": 98.0
+            }
+        }
+    ],
+    "Teachers": [
+        {
+            "name": "Jhon doe",
+            "email": "jhondoe@gmail.com",
+            "age": 31,
+            "subject": "English",
+            "empID": "emp-eng-65"
+        }
+    ]
+}
